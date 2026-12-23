@@ -1,4 +1,4 @@
-# The Longest Night
+# The Longest Night - Single Prompt Test
 
 An interactive 3D study of an astronomer on a winter night, built with three.js. The buttons and
 panels are 3D objects too, and the planets, the Moon's phase, the date and the globe's daylight
